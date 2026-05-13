@@ -12,7 +12,7 @@ import (
 	"github.com/gofiber/fiber/v3/middleware/cors"
 	"github.com/joho/godotenv"
 )
-
+// ขอบคุณน้องซีที่ช่วยชีวิตพี่ TT
 func main() {
 	_ = godotenv.Load()
 
